@@ -1,0 +1,13 @@
+--cpu Cortex-M3
+".\objects\startup_stm32l1xx_mdp.o"
+".\objects\modbus_test.o"
+".\objects\system_stm32l1xx.o"
+".\objects\stm32l1xx_usart.o"
+".\objects\stm32l1xx_rcc.o"
+".\objects\misc.o"
+".\objects\stm32l1xx_gpio.o"
+".\objects\stm32l1xx_it.o"
+--strict --scatter ".\Objects\008_RS485.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list ".\Listings\008_RS485.map" -o .\Objects\008_RS485.axf

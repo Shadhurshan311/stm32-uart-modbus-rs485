@@ -1,0 +1,31 @@
+./objects/stm32l1xx_usart.o: \
+  C:\Keil_v5\ARM\Boards\ST\STM32L-Discovery\STM32L1xx_StdPeriph_Driver\src\stm32l1xx_usart.c \
+  C:\Keil_v5\ARM\Boards\ST\STM32L-Discovery\STM32L1xx_StdPeriph_Driver\inc\stm32l1xx_usart.h \
+  C:\Keil_v5\ARM\INC\ST\STM32L1xx\stm32l1xx.h \
+  C:\Keil_v5\ARM\CMSIS\Include\core_cm3.h \
+  C:\Keil_v5\ARM\ARMCLANG\Bin\..\include\stdint.h \
+  C:\Keil_v5\ARM\CMSIS\Include\core_cmInstr.h \
+  C:\Keil_v5\ARM\CMSIS\Include\core_cmFunc.h \
+  C:\Keil_v5\ARM\INC\ST\STM32L1xx\system_stm32l1xx.h \
+  C:\Keil_v5\ARM\INC\ST\STM32L1xx\stm32l1xx_conf.h \
+  C:\Keil_v5\ARM\ARMCLANG\Bin\..\include\stdbool.h \
+  C:\Keil_v5\ARM\INC\ST\STM32L1xx\stm32l1xx_adc.h \
+  C:\Keil_v5\ARM\Boards\ST\STM32L-Discovery\STM32L1xx_StdPeriph_Driver\inc\stm32l1xx_aes.h \
+  C:\Keil_v5\ARM\Boards\ST\STM32L-Discovery\STM32L1xx_StdPeriph_Driver\inc\stm32l1xx_comp.h \
+  C:\Keil_v5\ARM\Boards\ST\STM32L-Discovery\STM32L1xx_StdPeriph_Driver\inc\stm32l1xx_crc.h \
+  C:\Keil_v5\ARM\Boards\ST\STM32L-Discovery\STM32L1xx_StdPeriph_Driver\inc\stm32l1xx_dac.h \
+  C:\Keil_v5\ARM\Boards\ST\STM32L-Discovery\STM32L1xx_StdPeriph_Driver\inc\stm32l1xx_dbgmcu.h \
+  C:\Keil_v5\ARM\Boards\ST\STM32L-Discovery\STM32L1xx_StdPeriph_Driver\inc\stm32l1xx_dma.h \
+  C:\Keil_v5\ARM\Boards\ST\STM32L-Discovery\STM32L1xx_StdPeriph_Driver\inc\stm32l1xx_exti.h \
+  C:\Keil_v5\ARM\Boards\ST\STM32L-Discovery\STM32L1xx_StdPeriph_Driver\inc\stm32l1xx_flash.h \
+  C:\Keil_v5\ARM\Boards\ST\STM32L-Discovery\STM32L1xx_StdPeriph_Driver\inc\stm32l1xx_gpio.h \
+  C:\Keil_v5\ARM\Boards\ST\STM32L-Discovery\STM32L1xx_StdPeriph_Driver\inc\stm32l1xx_i2c.h \
+  C:\Keil_v5\ARM\Boards\ST\STM32L-Discovery\STM32L1xx_StdPeriph_Driver\inc\stm32l1xx_iwdg.h \
+  C:\Keil_v5\ARM\Boards\ST\STM32L-Discovery\STM32L1xx_StdPeriph_Driver\inc\stm32l1xx_lcd.h \
+  C:\Keil_v5\ARM\Boards\ST\STM32L-Discovery\STM32L1xx_StdPeriph_Driver\inc\stm32l1xx_pwr.h \
+  C:\Keil_v5\ARM\Boards\ST\STM32L-Discovery\STM32L1xx_StdPeriph_Driver\inc\stm32l1xx_rcc.h \
+  C:\Keil_v5\ARM\Boards\ST\STM32L-Discovery\STM32L1xx_StdPeriph_Driver\inc\stm32l1xx_rtc.h \
+  C:\Keil_v5\ARM\Boards\ST\STM32L-Discovery\STM32L1xx_StdPeriph_Driver\inc\stm32l1xx_spi.h \
+  C:\Keil_v5\ARM\Boards\ST\STM32L-Discovery\STM32L1xx_StdPeriph_Driver\inc\stm32l1xx_syscfg.h \
+  C:\Keil_v5\ARM\Boards\ST\STM32L-Discovery\STM32L1xx_StdPeriph_Driver\inc\stm32l1xx_tim.h \
+  C:\Keil_v5\ARM\Boards\ST\STM32L-Discovery\STM32L1xx_StdPeriph_Driver\inc\stm32l1xx_wwdg.h
